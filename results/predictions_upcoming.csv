@@ -1,2 +1,1 @@
 date,kick_off,league,home_team,away_team,home_win,draw,away_win,home_win_ratings,draw_ratings,away_win_ratings,btts_yes,btts_goals_model,btts_ratings_model,xg_home,xg_away,home_win_and_btts,away_win_and_btts,derby
-2026-12-03,20:00,E0,Tottenham,Fulham,0.461,0.283,0.257,0.445,0.294,0.261,0.505,0.499,0.513,1.479,1.038,0.2,0.118,0
