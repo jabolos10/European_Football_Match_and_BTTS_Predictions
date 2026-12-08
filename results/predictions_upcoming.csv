@@ -1,5 +1,1 @@
 date,kick_off,league,home_team,away_team,home_win,draw,away_win,home_win_ratings,draw_ratings,away_win_ratings,btts_yes,btts_goals_model,btts_ratings_model,xg_home,xg_away,home_win_and_btts,away_win_and_btts,derby
-2026-12-07,17:30,I1,Venezia,Sassuolo,0.366,0.252,0.382,0.373,0.273,0.354,0.549,0.551,0.569,1.314,1.401,0.171,0.189,0
-2026-12-07,18:00,POL,Wisla Plock,Slask Wroclaw,0.419,0.266,0.315,0.42,0.281,0.299,0.555,0.543,0.548,1.473,1.219,0.203,0.152,0
-2026-12-07,19:45,I1,Fiorentina,Cagliari,0.53,0.256,0.214,0.503,0.27,0.227,0.536,0.541,0.552,1.743,1.067,0.248,0.117,0
-2026-12-07,20:00,SP1,Sevilla,Malaga,0.501,0.278,0.22,0.516,0.277,0.208,0.563,0.56,0.519,1.693,1.16,0.242,0.135,0
