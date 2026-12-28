@@ -1,4 +1,1 @@
 date,kick_off,league,home_team,away_team,home_win,draw,away_win,home_win_ratings,draw_ratings,away_win_ratings,btts_yes,btts_goals_model,btts_ratings_model,xg_home,xg_away,home_win_and_btts,away_win_and_btts,derby
-2026-12-27,14:00,E0,Coventry,Chelsea,0.244,0.251,0.505,0.24,0.255,0.505,0.542,0.578,0.613,1.201,1.753,0.14,0.254,0
-2026-12-27,16:30,E0,Man United,Nott'm Forest,0.443,0.268,0.289,0.449,0.272,0.28,0.563,0.608,0.595,1.652,1.395,0.236,0.18,0
-2026-12-27,19:00,E0,Crystal Palace,Arsenal,0.097,0.217,0.685,0.11,0.216,0.674,0.598,0.532,0.531,0.877,2.418,0.066,0.335,0
